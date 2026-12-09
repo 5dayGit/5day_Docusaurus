@@ -6,6 +6,19 @@ Editing a workspace helps maintain the accuracy, flexibility, and scalability of
 
 ## Permission Set
 
+To edit a Workspace, you need the **Edit Workspace** permission. Each default role has this level:
+
+| Role | Edit Workspace |
+|---|---|
+| Account Owner | All Workspaces |
+| Account Admin | All Workspaces |
+| Manager | Owned: only Workspaces where they are the Workspace Owner |
+| Member | None |
+| External Member | None |
+| Guest | None |
+
+**Edit Workspace** also controls the Workspace's core settings, including Timesheet Settings, Status Workflows, Task Types and Priorities. These are the default roles. On the Scale plan, a custom role can have its own level for this permission. To see the full list of levels, refer to [Roles and Permission of Workspace](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/Roles%20and%20Permission%20for%20Workspace).
+
 
 ## Edit Workspace
 There are two main ways to open the Edit workspace
