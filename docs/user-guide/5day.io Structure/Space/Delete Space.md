@@ -5,6 +5,19 @@ Deleting a Space removes it and all its associated data, such as Projects and Ta
 
 ## Permission Set
 
+To delete a Space, you need the **Delete Space** permission. Each default role has this level:
+
+| Role | Delete Space |
+|---|---|
+| Account Owner | All Spaces |
+| Account Admin | All Spaces |
+| Manager | Related: Spaces that contain a Project where they are Project Owner or Project Member |
+| Member | None |
+| External Member | None |
+| Guest | None |
+
+These are the default roles. On the Scale plan, a custom role can have its own level for this permission. To see the full list of levels, refer to [Roles and Permission of Space](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/Roles%20and%20Permission%20of%20Space).
+
 
 ## Delete Space
 There are two main ways to initiate the deletion of a Space
