@@ -40,11 +40,8 @@ The new status is saved straight away and shows in every view.
 1. Open the Project in **Board View**, grouped by **Status**.
 2. Drag the Task card to the column for the new status.
 
-:::tip
 If the board is grouped by another field, such as Assignee, open the card and change **Status** in Task Details instead. To change grouping, refer to [Group By in Board View](https://help.5day.io/docs/user-guide/Views/Board%20View/Group%20By%20in%20Board%20View).
-:::
 
-image
 ### **Quick Add (While Creating a Task)**
 While creating a task using Quick Add:
 
@@ -54,7 +51,6 @@ While creating a task using Quick Add:
 
 The task will be created with the selected status.
 
-image
 ## **Status Behavior**
 - The available statuses depend on the workflow mapped to the task type.
 - Tasks and subtasks share the same workflow logic.
