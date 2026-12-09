@@ -4,6 +4,18 @@ Once a Space is created in 5day.io, users with the appropriate permissions can e
 Editing a Space helps maintain the accuracy, flexibility, and scalability of your Space organization.
 
 ## Permission Set
+To edit a Space, you need the **Edit Space** permission. Each default role has this level:
+
+| Role | Edit Space |
+|---|---|
+| Account Owner | All Spaces |
+| Account Admin | All Spaces |
+| Manager | Related: Spaces that contain a Project where they are Project Owner or Project Member |
+| Member | None |
+| External Member | None |
+| Guest | None |
+
+Editing a Space includes changing its name, icon and color, and adding Projects to it. These are the default roles. On the Scale plan, a custom role can have its own level for this permission. To see the full list of levels, refer to [Roles and Permission of Space](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/Roles%20and%20Permission%20of%20Space).
 
 
 ## Edit Space
