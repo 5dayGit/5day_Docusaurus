@@ -5,8 +5,6 @@
 
 **Workspace** → **Space** → **Project** → **Section** → **Task** → **Subtask**
 
-<img width="1600" alt="Diagram of the 5day.io hierarchy from Workspace down to Subtask" src="EXISTING_IMAGE_1" />
-
 *The six levels of work in 5day.io.* 
 <img width="3988" height="2186" alt="image" src="https://github.com/user-attachments/assets/15489fa5-2771-4a38-a032-2c4d5c34cda5" />
 
