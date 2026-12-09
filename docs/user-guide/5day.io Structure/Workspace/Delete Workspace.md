@@ -1,12 +1,25 @@
 
-# Delete Space
+# Delete Workspace
 
 In 5day.io, a Workspace is the highest level of organization, containing Spaces, Projects, Sections, Tasks, and Subtasks. Deleting a Workspace removes it and all its associated data, including all Spaces and their contents, from your account. This action is permanent and should be performed with caution.
 
 ## Permission Set
 
+To delete a Workspace, you need the **Delete Workspace** permission. Each default role has this level:
 
-## Delete Space
+| Role | Delete Workspace |
+|---|---|
+| Account Owner | All Workspaces |
+| Account Admin | All Workspaces |
+| Manager | Owned: only Workspaces where they are the Workspace Owner |
+| Member | None |
+| External Member | None |
+| Guest | None |
+
+These are the default roles. On the Scale plan, a custom role can have its own level for this permission. To see the full list of levels, refer to [Roles and Permission of Workspace](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/Roles%20and%20Permission%20for%20Workspace).
+
+
+## Delete Workspace
 There are two main ways to initiate the deletion of a workspace
 
 | Method | Navigation Path | Description |
