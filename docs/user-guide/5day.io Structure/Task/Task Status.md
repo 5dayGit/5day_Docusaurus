@@ -27,38 +27,22 @@ The status of a task or subtask can be updated from multiple locations across [5
 1. Select a new status from the dropdown.
 1. The status will be updated immediately.
 
-image
-### **List View / Board View**
-### **List View**
-1. Ensure the **Status column** is visible. 
-   1. If not visible, click **Customize**.
-   1. Enable the **Status field**.
-   1. Save the view.
-1. Click on the Status field against the task.
-1. Select the required status.
+### List View
 
-image
-### **Board View**
-In Board View:
+1. Open the Project in **List View**.
+2. If the **Status** column is hidden, click **Customize**, turn on **Status**, and click **Save**.
+3. Click the status of the Task you want to change.
+4. Select the new status from the list.
+The new status is saved straight away and shows in every view.
 
-- Each column can also be represented as status.
-- Drag and drop the task card from one column to another.
-- The status updates automatically.
+### Board View
 
-image
-### **My Work**
-1. Navigate to **My Work**.
-1. Click on a task to open the Task Details.
-1. Click on the **Status field**.
-1. Select the desired status.
+1. Open the Project in **Board View**, grouped by **Status**.
+2. Drag the Task card to the column for the new status.
 
-image
-### **Bulk Update**
-1. Select multiple tasks or subtasks.
-1. Click on the **Bulk Update bar**.
-1. Choose the **Status field**.
-1. Select the required status.
-1. Apply changes to update all selected items at once.
+:::tip
+If the board is grouped by another field, such as Assignee, open the card and change **Status** in Task Details instead. To change grouping, refer to [Group By in Board View](https://help.5day.io/docs/user-guide/Views/Board%20View/Group%20By%20in%20Board%20View).
+:::
 
 image
 ### **Quick Add (While Creating a Task)**
