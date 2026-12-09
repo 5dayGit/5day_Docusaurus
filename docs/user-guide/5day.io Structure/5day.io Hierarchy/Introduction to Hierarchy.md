@@ -19,14 +19,6 @@
 | Task | One piece of work with an owner, dates and a status | Write launch blog post |
 | Subtask | A smaller step inside a Task | Get legal review on the draft |
 
-<img width="1600" alt="5day.io sidebar showing a Workspace expanded into its Spaces and Projects" src="EXISTING_IMAGE_2" />
-
-*How the hierarchy appears in the sidebar.* 
-
-<img width="2992" height="1720" alt="image" src="https://github.com/user-attachments/assets/dfc66547-862b-48e9-bbb7-27de4dbcb98e" />
-
-
-
 ## Rules to Know
 
 - Every Task belongs to a Project, and every Subtask belongs to a Task.
