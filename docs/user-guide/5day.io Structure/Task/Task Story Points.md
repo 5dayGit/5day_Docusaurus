@@ -11,6 +11,12 @@ This method is especially beneficial for agile project management.
 Story Points are numeric values (e.g., 1, 2, 3, 5, 8…) and are used to maintain consistent relative sizing across tasks. Each task and subtask maintains its own individual story point value.
 
 ## Subscription Association
+| Plan | Story Points |
+|---|---|
+| Free | ✅ Included|
+| Growth | ✅ Included |
+| Scale | ✅ Included |
+
 
 ## Permission Set
 
