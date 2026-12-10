@@ -1,39 +1,44 @@
-## Using [**5day.io**](http://5day.io/) as an Action in Zapier
-## **Overview**
-When you use [5day.io](http://5day.io/) as an **Action**, Zapier creates a new task in [5day.io](http://5day.io/) based on an event that occurs in another application.
+# Zapier Actions
 
-Currently, the supported action event is:
+When you use 5day.io as an **Action** in Zapier, an event in another app creates a Task in 5day.io. For example, a new form response can become a Task in your Content Requests Project.
 
-- *Create Task*
+## Supported Action: Create Task
 
-This allows external activity to automatically generate work inside [5day.io](http://5day.io/).
-## **When to Use This**
-Use [5day.io](http://5day.io/) as an action when you want an external event to create a task in a specific project.
+Creates a new Task in the Project you choose.
 
-For example:
+| Field | Required | Description |
+|---|---|---|
+| Project | Yes | The Project the Task is created in |
+| Task Name | Yes | The Task's title, often mapped from the other app, such as the form's subject line |
+| Task Type | No | Uses the Project's default if left empty |
+| Task Status | No | The starting status |
+| Assignee | No | The person responsible |
+| Start Date | No | When work begins |
+| Due Date | No | When it is due |
+| Section | No | The Section inside the Project |
+| Priority | No | The Task's priority |
+| Budget Type | No | Available only when Project Finance is turned on |
+| Description | No | Details for the Task |
 
-- Create a task when a new record is added in another system.
-- Create a task when a form is submitted.
-## **How It Works**
-Inside Zapier:
+## Example
 
-1. Select another application as the Trigger.
-1. Add a new Action step.
-1. Choose [**5day.io**](http://5day.io/) as the Action app.
-1. Select **Create Task**.
-1. Connect your [5day.io](http://5day.io/) account.
-1. Configure the required fields: 
-   1. **Project** (required)
-   1. **Task Name** (required)
-1. Map additional optional fields if needed: 
-   1. Task Type
-   1. Task Status
-   1. Assignee
-   1. Start Date
-   1. Due Date
-   1. Section
-   1. Priority
-   1. Budget Type (only if Project Finance is enabled)
-   1. Description
-1. Test the action.
-1. Publish the Zap.
+A Typeform submission creates a Task in **Content Requests**:
+
+1. Trigger: **Typeform** → **New Entry**.
+2. Action: **5day.io** → **Create Task**.
+3. Map **Task Name** to the form's "Request title" field and **Due Date** to "Needed by".
+4. Set **Project** to Content Requests and **Section** to Inbox.
+5. Test the step and publish the Zap.
+
+:::note
+To create Tasks through Zapier, the connected user needs **Edit Project** and **Add Task** permission in that Project.
+:::
+
+## Other References
+
+To set up the integration, refer to [Intro to Zapier Integration](https://help.5day.io/docs/user-guide/Integrations/Zapier/Intro%20to%20Zapier%20Integration).
+
+To start Zaps from new 5day.io Tasks, refer to [Triggers](https://help.5day.io/docs/user-guide/Integrations/Zapier/Triggers).
+
+To turn Zapier on for your account, refer to [Enable or Disable Zapier Integration](https://help.5day.io/docs/user-guide/Integrations/Zapier/Enable%20or%20Disable%20Zapier%20Integration).
+
