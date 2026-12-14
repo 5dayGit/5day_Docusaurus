@@ -1,5 +1,3 @@
-# **Overview**
-
 **Quick Add** is a feature in 5day.io that lets you swiftly create core entities—like workspaces, projects, sections, tasks, time entries, and reminders—without navigating away from your current screen. It enhances productivity by centralizing all creation actions into a single, easy-to-access drawer.
 
 Access to each option in Quick Add is determined by the user’s **permission settings**. Only the items a user has permission to create will be visible.
