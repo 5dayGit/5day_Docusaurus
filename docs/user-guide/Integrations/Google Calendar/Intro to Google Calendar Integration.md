@@ -12,9 +12,6 @@ Google Calendar integration helps you manage meetings and project work together 
 
 You can plan deadlines alongside meetings, reschedule tasks visually, and avoid conflicts between project commitments and external events. This provides better visibility of your workload and improves overall schedule management.
 
-**Subscription**
-
-Permission
 ## **Permissions Required to Enable Google Calendar Integration**
 Google Calendar integration can be enabled or disabled only by users who have access to **Account Settings** and permission to manage integrations.
 ## **Key Features of Google Calendar Integration**
