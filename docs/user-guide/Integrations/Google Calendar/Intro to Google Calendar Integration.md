@@ -1,5 +1,3 @@
-## Overview
-
 Google Calendar integration allows you to connect your Google account with [5day.io](http://5day.io/) and manage your meetings and project tasks from a single calendar view.
 
 Once connected, your Google Calendar events are displayed inside **My Calendar** in [5day.io](http://5day.io/). At the same time, your assigned [5day.io](http://5day.io/) tasks and subtasks sync to Google Calendar as events.
