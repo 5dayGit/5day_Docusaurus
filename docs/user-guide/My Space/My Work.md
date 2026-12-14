@@ -1,5 +1,3 @@
-## **Overview**
-
 **"My Work"** is your personal command center inside 5day.io.  
 It gathers all the tasks and subtasks assigned to you across projects into a single, organized view.  
 This ensures that you always know what needs your attention, without switching between multiple boards or projects.  
