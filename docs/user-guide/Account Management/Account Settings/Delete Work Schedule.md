@@ -1,4 +1,3 @@
-# **Delete a Work Schedule**
 1. **Go to Work Schedule:**\
    Navigate to **Account Settings → General → Work Schedule**.
 1. **Find the Work Schedule to Delete:**\
@@ -13,7 +12,6 @@
    Click **Yes** to confirm.
 
    <img width="3560" height="2300" alt="image" src="https://github.com/user-attachments/assets/083ab11b-b99a-4e09-9f27-eb6661087798" />
-
 
 ## **⚠️ Important Note:**
 - You **cannot delete** a work schedule if it is currently marked as the **default work schedule**.
