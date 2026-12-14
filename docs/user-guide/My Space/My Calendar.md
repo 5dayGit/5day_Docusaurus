@@ -1,5 +1,3 @@
-# Overview
-
 My Calendar helps you view all your scheduled tasks in one place.
 
 It shows:
