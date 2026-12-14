@@ -104,7 +104,6 @@ const sidebars = {
             "user-guide/5day.io Structure/project/Create Project",
             "user-guide/5day.io Structure/project/Edit Project",
             "user-guide/5day.io Structure/project/Delete Project",
-            "user-guide/5day.io Structure/project/Add people to a project",
             "user-guide/5day.io Structure/project/Duplicate Project",
             "user-guide/5day.io Structure/project/Rename Project",
             "user-guide/5day.io Structure/project/Move Project",
