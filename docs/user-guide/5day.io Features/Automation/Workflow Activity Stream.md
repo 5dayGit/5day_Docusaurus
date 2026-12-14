@@ -15,7 +15,6 @@ Each workflow activity entry includes:
 
 This gives complete visibility into when, how, and on what item the automation was executed.
 
-image
 ## **Status Types**
 Each workflow execution will have one of the following statuses:
 
