@@ -57,10 +57,3 @@ This action removes the person’s membership in the selected workspace. Their a
 - [Change a workspace owner](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/Workspace%20Owner/)
 
 - [Add people to a project](https://help.5day.io/docs/user-guide/5day.io%20Structure/project/Add%20People%20to%20a%20Project/)
-
-## Other References
-
-To get more details about workspace owner , refer to the [Workspace Owner](https://github.com/5dayGit/5day_Docusaurus/blob/main/docs/user-guide/5day.io%20Structure/Workspace/Workspace%20Owner.md).
-
-To explore about workspace details , refer to the [Workspace Details](https://github.com/5dayGit/5day_Docusaurus/blob/main/docs/user-guide/5day.io%20Structure/Workspace/Workspace%20Details.md).
-
