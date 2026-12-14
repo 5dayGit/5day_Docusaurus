@@ -55,13 +55,13 @@ const sidebars = {
           type: 'category',
           label: 'Space',
           items: [
-            'user-guide/5day.io Structure/Space/Intro to Space',
-            'user-guide/5day.io Structure/Space/Roles and Permission of Space',
-            'user-guide/5day.io Structure/Space/Add Space',
-            'user-guide/5day.io Structure/Space/Edit Space',
-            'user-guide/5day.io Structure/Space/Delete Space',
-            'user-guide/5day.io Structure/Space/List of Spaces',
-            'user-guide/5day.io Structure/Space/Space Views'
+            'user-guide/5day.io Structure/Space/About spaces',
+            'user-guide/5day.io Structure/Space/Space roles and permissions',
+            'user-guide/5day.io Structure/Space/Create a space',
+            'user-guide/5day.io Structure/Space/Edit a space',
+            'user-guide/5day.io Structure/Space/Delete a space',
+            'user-guide/5day.io Structure/Space/Find spaces in a workspace',
+            'user-guide/5day.io Structure/Space/View projects in a space'
           ],
         },
         {
