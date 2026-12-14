@@ -36,6 +36,6 @@ When you select the Delete option, the following steps occur:
 
 ## Related guides
 
-To add a new space , refer to the [Add Space](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/Add%20Space).
+To add a new space , refer to the [Add Space](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/Create%20a%20space).
 
-To explore all created spaces, refer to the [List of Spaces](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/List%20of%20Spaces).
+To explore all created spaces, refer to the [List of Spaces](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/Find%20spaces%20in%20a%20workspace).
