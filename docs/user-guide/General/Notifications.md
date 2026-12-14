@@ -1,5 +1,3 @@
-# Notifications
-
 Notifications in [5day.io](http://5day.io/) help you stay updated on everything important across your projects, tasks, timesheets, reminders, and other activities. The notifications panel shows all alerts in one place so you can quickly review updates, mark them as read, or clear them as needed.
 
 Each notification includes relevant details and quick actions that help you stay updated. You can also manage how and where you receive notifications by accessing Notification Settings.
