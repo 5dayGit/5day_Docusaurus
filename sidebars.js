@@ -100,11 +100,11 @@ const sidebars = {
           type: 'category',
           label: 'Project',
           items: [
-            "user-guide/5day.io Structure/project/Intro to Project",
+            "user-guide/5day.io Structure/project/About projects",
             "user-guide/5day.io Structure/project/Create Project",
             "user-guide/5day.io Structure/project/Edit Project",
             "user-guide/5day.io Structure/project/Delete Project",
-            "user-guide/5day.io Structure/project/Add People to a Project",
+            "user-guide/5day.io Structure/project/Add people to a project",
             "user-guide/5day.io Structure/project/Duplicate Project",
             "user-guide/5day.io Structure/project/Rename Project",
             "user-guide/5day.io Structure/project/Move Project",
