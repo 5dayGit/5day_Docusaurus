@@ -1,5 +1,3 @@
-# **Overview**
-
 **My Timesheet** in 5day.io gives every user a centralized view to track their time logged across projects — whether it’s billable hours, internal work, or time off. It’s designed to help both individuals and managers get a clear picture of time utilization and stay aligned on productivity goals.
 
 From this single interface, users can:
