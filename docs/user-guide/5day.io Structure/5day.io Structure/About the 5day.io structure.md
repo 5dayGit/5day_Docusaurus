@@ -16,11 +16,11 @@ A typical setup starts with a workspace, then uses spaces to group projects. Wit
 
 ### Choose the right level
 
-- [**Workspace**](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/Intro%20to%20Workspace/). Organize an area of work and manage its settings and access. For example, Marketing.
+- [**Workspace**](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/About%20workspaces/). Organize an area of work and manage its settings and access. For example, Marketing.
 
-- [**Space**](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/Intro%20to%20Space/). Group related projects within a workspace. For example, Campaigns.
+- [**Space**](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/About%20spaces/). Group related projects within a workspace. For example, Campaigns.
 
-- [**Project**](https://help.5day.io/docs/user-guide/5day.io%20Structure/project/Intro%20to%20Project/). Track work for a shared goal or deliverable. For example, Product launch.
+- [**Project**](https://help.5day.io/docs/user-guide/5day.io%20Structure/project/About%20projects/). Track work for a shared goal or deliverable. For example, Product launch.
 
 - [**Section**](https://help.5day.io/docs/user-guide/5day.io%20Structure/section/Intro%20to%20Section/). Group related tasks within a project. For example, Launch content.
 
@@ -38,7 +38,7 @@ Every task belongs to a project, and every subtask belongs to a task. Each works
 
 ## Where to start
 
-- [About workspaces](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/Intro%20to%20Workspace/)
+- [About workspaces](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/About%20workspaces/)
 
 - [Create a project](https://help.5day.io/docs/user-guide/5day.io%20Structure/project/Create%20Project/)
 
