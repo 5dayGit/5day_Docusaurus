@@ -32,7 +32,7 @@ const sidebars = {
           type: 'category',
           label: '5day.io Structure',
           items: [
-            'user-guide/5day.io Structure/5day.io Structure/Intro to 5day.io Structure'
+            'user-guide/5day.io Structure/5day.io Structure/About the 5day.io structure'
           ],
         },
         {
@@ -41,7 +41,7 @@ const sidebars = {
           items: [
             'user-guide/5day.io Structure/Workspace/Intro to Workspace',
             'user-guide/5day.io Structure/Workspace/Roles and Permission for Workspace',
-            'user-guide/5day.io Structure/Workspace/Add Workspace',
+            'user-guide/5day.io Structure/Workspace/Create a workspace',
             'user-guide/5day.io Structure/Workspace/Edit Workspace',
             'user-guide/5day.io Structure/Workspace/Delete Workspace',
             'user-guide/5day.io Structure/Workspace/List of Workspace',
