@@ -23,4 +23,6 @@ A Space can help you:
 
 **Navigation**: Easily switch between Spaces within a Workspace using the sidebar.
 
+## Example
 
+In a Marketing workspace, a Campaigns space can group product launches and ongoing campaigns. Each campaign can be tracked as a separate project.
