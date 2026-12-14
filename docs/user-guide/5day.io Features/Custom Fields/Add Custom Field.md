@@ -72,15 +72,12 @@ To add custom field at task type of workspace,
 
 The added custom field will appear under all tasks/subtasks of workspace where this task type has been used.
 
-https://github.com/user-attachments/assets/7d7fc384-0009-4df9-a95b-f18d45b4df9e
-
 The added Custom Field can be viewed at
 
  - Task List View
  - Task Board View
  - Under Customize of ‘List View’ & ‘Board View’
  - Under Filters & Group By in all views.
-
 
 ### Add custom field at Project -> Task Type
 
