@@ -30,10 +30,10 @@ When you access the Edit option, you can perform the following actions depending
 
 **Add Project**: Add a new Project within the Space. For more details refer Add Project
 
-**Delete Space:** Delete selected space. For more details refer [Delete Space](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/Delete%20Space)
+**Delete Space:** Delete selected space. For more details refer [Delete Space](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/Delete%20a%20space)
 
 ## Related guides
 
-To add a new space , refer to the [Add Space](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/Add%20Space).
+To add a new space , refer to the [Add Space](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/Create%20a%20space).
 
-To explore all created spaces, refer to the [List of Spaces](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/List%20of%20Spaces).
+To explore all created spaces, refer to the [List of Spaces](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/Find%20spaces%20in%20a%20workspace).
