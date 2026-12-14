@@ -1,4 +1,3 @@
-# **Remove a User**
 1. **Go to Account Settings:**\
    Click on your **Profile Icon** at the bottom-left (or top navigation bar) and select **Account Settings**.
 1. **Open People Section:**
