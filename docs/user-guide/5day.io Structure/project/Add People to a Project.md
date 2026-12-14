@@ -12,8 +12,6 @@ Give existing workspace members access to a project from the project menu or Pro
 
 5. Select **Add** - they’ll immediately be added to the project.
 
-<img width="3616" height="2448" alt="image" src="https://github.com/user-attachments/assets/1fd2d813-2ef0-4785-a124-d07f100a439b" />
-
 ### Option 2: add via Project Settings
 
 1. Inside the project, select the **three-dot menu (⋮)** next to the project name.
@@ -25,8 +23,6 @@ Give existing workspace members access to a project from the project menu or Pro
 4. Select **Add People**.
 
 5. Choose members from the existing list and select **Add**.
-
-<img width="3616" height="2448" alt="image" src="https://github.com/user-attachments/assets/bffedfff-6caf-4fca-9680-49e4c05d0ec6" />
 
 ## Invite new members to a project
 
