@@ -27,11 +27,11 @@
 
 ## Other References
 
-To read the full structure overview, refer to [Intro to 5day.io Structure](https://help.5day.io/docs/user-guide/5day.io%20Structure/5day.io%20Structure/Intro%20to%205day.io%20Structure).
+To read the full structure overview, refer to [Intro to 5day.io Structure](https://help.5day.io/docs/user-guide/5day.io%20Structure/5day.io%20Structure/About%20the%205day.io%20structure).
 
-To set up the top level, refer to [Intro to Workspace](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/Intro%20to%20Workspace).
+To set up the top level, refer to [Intro to Workspace](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/About%20workspaces).
 
-To group Projects, refer to [Intro to Space](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/Intro%20to%20Space).
+To group Projects, refer to [Intro to Space](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/About%20spaces).
 
-To plan work, refer to [Intro to Project](https://help.5day.io/docs/user-guide/5day.io%20Structure/project/Intro%20to%20Project).
+To plan work, refer to [Intro to Project](https://help.5day.io/docs/user-guide/5day.io%20Structure/project/About%20projects).
 
