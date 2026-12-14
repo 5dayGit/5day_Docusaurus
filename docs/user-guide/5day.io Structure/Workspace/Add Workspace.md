@@ -1,64 +1,65 @@
 In 5day.io, **Workspace** serves as the highest level of organization within your account. It allows you to manage multiple departments, teams, or business units separately while keeping everything connected within the same ecosystem.
 
-## Subscription Association
+## Before you begin
 
-| Plan | Number of Workspace |
-|--|--|
-| Free | 1 |
-| Growth | Unlimited |
-| Scale | Unlimited |
+Your role needs the **Add** permission for **Workspace**. To use the Account Settings route, you also need access to **Account Settings**.
 
-## Add Workspace
+- **Free**. One workspace.
 
-You can create a new workspace in multiple ways within 5day.io:
+- **Growth**. Unlimited workspaces.
 
-To create workspace via Quick Add
+- **Scale**. Unlimited workspaces.
 
- 1. From top/left navigation bar, click on 'Quick Add'
- 2. Select 'Workspace' from left bar.
- 3. Create a workspace.
+Check the workspaces already in the account if you are on the Free plan.
+
+## Open the workspace form
+
+### From Quick Add
+
+1. Open **Quick Add** in the main navigation.
+
+2. Select **Workspace** from the list of items you can create.
 
 <img width="1582" height="602" alt="Quick Add-1" src="https://github.com/user-attachments/assets/e163a2d5-4499-406c-8baa-c55f7f730a82" />
 
+### From Account Settings
 
-To create workspace via Account Settings
+1. Select your profile avatar.
 
- 1. You should have a permission to access account settings.
- 2. From top/left navigation bar, click on your personal avatar.  
- 3. Select 'More' from Account Settings panel.
- 4. Select 'Workspaces' from left panel.
- 5. Click 'Add' to create a workspace.
+2. In the **Account Settings** panel, select **More**.
+
+3. Select **Workspaces** in the left panel.
+
+4. Select **Add**.
 
 <img width="511" height="989" alt="Quick Add" src="https://github.com/user-attachments/assets/bddff5c1-e035-4a69-bb14-5cb6112e299b" />
 
+### From Projects
 
-To create workspace via Workspace Views
+1. Open **Projects** in the main navigation. You can also use the **P** keyboard shortcut.
 
- 1. From top/left navigation bar, click on 'Projects' or press 'p' to create workspace via shortcut key. 
- 2. Click 'Add' to create a workspace.
+2. Select **Add** and choose **Workspace** if prompted to choose an item type.
 
-## Workspace Details
+## Enter the workspace details
 
-While creating a workspace, following information is needed:
-| Field | Description |
-|--|--|
-| Icon & Color | Choose a representative icon and color to visually distinguish your workspace |
-| Name | Provide a clear and meaningful name of your  workspace |
+1. Enter a **Name** that helps your team recognize the workspace.
 
-The **user who creates the workspace** automatically becomes the **owner** of that workspace.
+2. Choose an icon and color so it is easy to identify.
 
-Ownership can later be updated through the **Edit Workspace**, if needed.
+3. Submit the form. Open [the account’s workspace list](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/List%20of%20Workspace/) to find the new workspace.
 
-The newly created workspace will be visible in the **Workspace List** view.
+The person who creates the workspace becomes its owner. To hand it over later, follow [Change a workspace owner](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/Workspace%20Owner/).
 
-You can edit, or delete the workspace based on your assigned **role and permissions**.
+## About the workspace ID
 
-## Workspace ID
+Each workspace has a unique ID used in its direct URL. If you share the workspace URL, recipients still need permission to open it.
 
-Once the workspace gets created, each will have a its unique ID to access directly via URL.
 <img width="1634" height="107" alt="image" src="https://github.com/user-attachments/assets/c8f4086c-4e21-47c9-96af-47aa3746320f" />
 
-## Other References
-To modify the workspace, refer [Edit Workspace](https://github.com/5dayGit/5day_Docusaurus/blob/main/docs/user-guide/5day.io%20Structure/Workspace/Edit%20Workspace.md).
+## Next steps
 
-To explore all workspaces, refer [List of Workspace](https://github.com/5dayGit/5day_Docusaurus/blob/main/docs/user-guide/5day.io%20Structure/Workspace/Edit%20Workspace.md).
+- [Edit a workspace](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/Edit%20Workspace/)
+
+- [Add people to the workspace](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/People%20at%20Workspace/)
+
+- [Create a project](https://help.5day.io/docs/user-guide/5day.io%20Structure/project/Create%20Project/)
