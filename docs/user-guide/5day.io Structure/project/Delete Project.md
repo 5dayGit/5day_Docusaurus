@@ -1,8 +1,6 @@
 # Delete Project
 To delete a project in 5day.io, follow these steps:
 
-### IMAGE
-
 1. **Select the Project**: Click on the project name that you want to delete.
 1. **Open the Three-Dot Menu**: Next to the project name, click on the three-dot menu.
 1. **Click on 'Delete'**: From the dropdown, select the **Delete** option.
