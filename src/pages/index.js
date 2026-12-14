@@ -40,7 +40,7 @@ function QuickLinks() {
     {
       title: '5day.io Structure',
       description: 'Understand how workspaces, spaces, projects and sections come together to organize your work.',
-      to: '/docs/user-guide/5day.io%20Structure/5day.io%20Structure/Intro%20to%205day.io%20Structure',
+      to: '/docs/user-guide/5day.io%20Structure/5day.io%20Structure/About%20the%205day.io%20structure',
       icon: '/img/quicklinks/Strucutre.svg'
     },
     {
