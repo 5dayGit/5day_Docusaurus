@@ -11,8 +11,6 @@ The **Usage** tab under Workflows provides an overview of the total workflows co
 
 You will now see workflow configuration and execution details.
 
-image
-
 ## **What You Can See in Workflow Usage**
 The Usage section displays two key information cards:
 
