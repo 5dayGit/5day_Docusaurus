@@ -1,5 +1,3 @@
-# Global Search
-## Overview
 Global Search helps you quickly find anything within your [5day.io](http://5day.io/) account—tasks, projects, and users—without navigating through multiple workspaces or menus.
 
 It provides a unified search panel so you can type a keyword and instantly locate relevant items across the entire system.
