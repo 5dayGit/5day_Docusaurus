@@ -1,37 +1,45 @@
+## Organize your work
 
-# Introduction to Hierarchy
+Your 5day.io account is the home for your organization. Inside it, workspaces organize the work for teams, departments, or business units. Projects hold the work for a specific goal. Tasks and subtasks capture what needs to get done.
 
-5day.io organizes work in six levels, from the broadest container down to the smallest piece of work. Each level sits inside the one above it, so related work stays grouped as your team grows.
+### Why Structure Matters
+Using the [5day.io](http://5day.io/) structure helps you:
 
-**Workspace** → **Space** → **Project** → **Section** → **Task** → **Subtask**
+- Organize work by teams and initiatives
+- Keep related tasks and projects grouped logically
+- Track execution without losing context
+- Scale from a single team to multiple departments easily
 
-*The six levels of work in 5day.io.* 
-<img width="3988" height="2186" alt="image" src="https://github.com/user-attachments/assets/15489fa5-2771-4a38-a032-2c4d5c34cda5" />
+### How the levels fit together
 
-## The Six Levels
+A typical setup starts with a workspace, then uses spaces to group projects. Within a project, sections group tasks, and subtasks break a task into smaller steps. You can also create a project directly in a workspace when a space is unnecessary.
 
-| Level | What it holds | Example |
-|---|---|---|
-| Workspace | Spaces and Projects for one organization or business unit. Each Workspace has its own settings, and data is not shared across Workspaces. | Marketing |
-| Space | Projects for one department, client or focus area | Content |
-| Project | Tasks working toward one goal | Q1 Product Launch Campaign |
-| Section | A group of Tasks inside a Project, such as a phase or sprint | Pre-launch |
-| Task | One piece of work with an owner, dates and a status | Write launch blog post |
-| Subtask | A smaller step inside a Task | Get legal review on the draft |
+### Choose the right level
 
-## Rules to Know
+- [**Workspace**](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/About%20workspaces/). Organize an area of work and manage its settings and access. For example, Marketing.
 
-- Every Task belongs to a Project, and every Subtask belongs to a Task.
-- Settings such as Status Workflows, Task Types and Priorities are defined at Workspace level and used by the Projects inside it.
-- Permissions apply at each level. For example, a user can see a Workspace without being able to edit it.
+- [**Space**](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/About%20spaces/). Group related projects within a workspace. For example, Campaigns.
 
-## Other References
+- [**Project**](https://help.5day.io/docs/user-guide/5day.io%20Structure/project/About%20projects/). Track work for a shared goal or deliverable. For example, Product launch.
 
-To read the full structure overview, refer to [Intro to 5day.io Structure](https://help.5day.io/docs/user-guide/5day.io%20Structure/5day.io%20Structure/About%20the%205day.io%20structure).
+- [**Section**](https://help.5day.io/docs/user-guide/5day.io%20Structure/section/Intro%20to%20Section/). Group related tasks within a project. For example, Launch content.
 
-To set up the top level, refer to [Intro to Workspace](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/About%20workspaces).
+- [**Task**](https://help.5day.io/docs/user-guide/5day.io%20Structure/Task/Intro%20to%20Task/). Track a piece of work that needs to be completed. For example, Draft the launch announcement.
 
-To group Projects, refer to [Intro to Space](https://help.5day.io/docs/user-guide/5day.io%20Structure/Space/About%20spaces).
+- [**Subtask**](https://help.5day.io/docs/user-guide/5day.io%20Structure/Task/Intro%20to%20Subtask/). Break a task into smaller steps you can track. For example, Review the headline.
 
-To plan work, refer to [Intro to Project](https://help.5day.io/docs/user-guide/5day.io%20Structure/project/About%20projects).
+### See the structure in use
 
+The Marketing team uses its Campaigns space for several launches. In the Product launch project, the Launch content section groups writing and review tasks. The Draft the launch announcement task has two subtasks, Review the headline and Approve the copy. Each task has a clear place in the project, and the team can find the announcement work alongside the rest of the launch.
+
+### Where work belongs
+
+Every task belongs to a project, and every subtask belongs to a task. Each workspace has its own settings and access rules.
+
+## Where to start
+
+- [About workspaces](https://help.5day.io/docs/user-guide/5day.io%20Structure/Workspace/About%20workspaces/)
+
+- [Create a project](https://help.5day.io/docs/user-guide/5day.io%20Structure/project/Create%20Project/)
+
+- [Create a task](https://help.5day.io/docs/user-guide/5day.io%20Structure/Task/Add%20Task/)
