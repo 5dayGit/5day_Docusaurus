@@ -1,5 +1,3 @@
-# Overview
-
 **Reminders** in 5day.io help you stay on top of your schedule—whether it's for personal tasks, project deliverables, or team follow-ups. You can create reminders for any important activity and get notified at the right time to take action.
 
 Reminders can be created independently or linked directly to a specific **task or subtask**, offering flexibility to organize your day or plan work-specific updates.
