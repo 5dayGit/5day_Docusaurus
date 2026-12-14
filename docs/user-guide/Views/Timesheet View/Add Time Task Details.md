@@ -23,9 +23,6 @@ From here, you can:
 
 <img width="3560" height="2300" alt="image" src="https://github.com/user-attachments/assets/217868e3-17c0-4bf9-82d6-f46079a2e657" />
 
-
-📎 Want to know more about the Time Entry Form?
-
 ## **Option 2: Start Timer**
 If you'd rather let the system track time for you:
 
@@ -37,7 +34,6 @@ If you'd rather let the system track time for you:
 
 <img width="3560" height="2300" alt="image" src="https://github.com/user-attachments/assets/6b9c7a88-752e-4eb2-af98-451d8e6a467c" />
 
-
 ## **Viewing Logged Time**
 After time is logged (whether manually or via timer), you can view all related entries by clicking the **Time Logged** field beside the task’s timer bar. This provides a breakdown of all time tracked for that task, including:
 
@@ -47,5 +43,3 @@ After time is logged (whether manually or via timer), you can view all related e
 - Billable or non-billable time entry
 
 <img width="3560" height="2300" alt="image" src="https://github.com/user-attachments/assets/0b440d83-aa1e-4465-82fe-e50905f8b87d" />
-
-
