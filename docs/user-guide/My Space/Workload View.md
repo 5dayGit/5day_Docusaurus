@@ -14,7 +14,7 @@ Click the **'Home'** icon in the left sidebar menu of 5day.io.
 
 Upon clicking, you will be find the option to access the **Workload View** page, where your own row and your team's tasks (per your permissions) are already loaded.
 
-<img width="1780" height="1150" alt="image" src="https://github.com/user-attachments/assets/a1e49da7-9092-483e-a35c-678955d96eb2" />
+<img width="1680" height="1050" alt="image" src="https://github.com/user-attachments/assets/fc11c4d2-2f66-47c8-b8ae-3274f5e4c028" />
 
 ## How the Bar Reflects Workload
 
