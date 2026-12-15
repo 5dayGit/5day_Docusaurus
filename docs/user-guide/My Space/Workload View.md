@@ -8,17 +8,11 @@ In this first phase, _Workload View_ is available at the **tenant level**. Works
 
 [[CONFIRM: plan availability for Workload View — not stated in the source material. Once confirmed, state it here the way My Work does: "Workload View is available across all subscription plans of 5day.io without any restriction," or name the plans it's limited to.]]
 
-## Who can Access
-
-**All users** of a tenant can open _Workload View_ once they log in — it sits under the **Home** section for everyone, irrespective of role.
-
-Your own row always appears first. [[CONFIRM: which other users appear in your Workload View depends on a permission list that hasn't been shared yet — add the rule here once it is.]]
-
 ## How to Access
 
 Click the **'Home'** icon in the left sidebar menu of 5day.io.
 
-Upon clicking, you will be redirected to the **Workload View** page, where your own row and your team's rows (per your permissions) are already loaded.
+Upon clicking, you will be find the option to access the **Workload View** page, where your own row and your team's tasks (per your permissions) are already loaded.
 
 <img width="3560" height="2300" alt="image" src="PASTE_SCREENSHOT_ATTACHMENT_URL_HERE" />
 
