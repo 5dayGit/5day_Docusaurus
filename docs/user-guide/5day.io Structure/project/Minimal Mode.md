@@ -25,7 +25,8 @@ A **"Minimal Mode"** control with a toggle appears in the top header of every su
 
 Click anywhere on the **"Minimal Mode"** box to turn it on. Minimal Mode is **off by default**.
 
-<img width="3560" height="2300" alt="image" src="PASTE_SCREENSHOT_ATTACHMENT_URL_HERE" />
+<img width="1618" height="1029" alt="image" src="https://github.com/user-attachments/assets/c8d0b8b5-c0b9-45a5-a85f-c951b43cc8d6" />
+
 
 ## What Happens When You Turn It On
 
