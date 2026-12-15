@@ -52,6 +52,9 @@ You can create a task from wherever you notice the need, and the pop-up pre-fill
 
 In every entry point, **Estimation** and **Assignee** are shown directly on the pop-up's main view — never tucked behind an extra click — because both are central to what this view is for.
 
+<img width="1680" height="1050" alt="image" src="https://github.com/user-attachments/assets/c09e71ae-8fae-415c-8e4c-3336a9e98a5b" />
+
+
 ## Mandatory Fields and Validation
 
 **Estimation** and **Location** are mandatory from every entry point. Pre-filling a field in some entry points saves you a step, but doesn't make it optional — submitting without Estimation, or without Assignee or Location where they're still blank, is blocked with a validation error.
