@@ -44,6 +44,9 @@ Click anywhere on the **"Minimal Mode"** box to turn it on. Minimal Mode is **of
 
 **Active screen** expands to occupy the full available space.
 
+<img width="1618" height="1029" alt="image" src="https://github.com/user-attachments/assets/f8e26cf7-1b89-4cdf-882a-1a0fb7a91061" />
+
+
 A persistent **"Minimal Mode"** button appears in the top-right corner so you can return to normal mode at any time. All keyboard shortcuts are temporarily disabled. Every transition animates in under 300ms, and the main content area resizes without any layout shift.
 
 ## Working Inside Minimal Mode
