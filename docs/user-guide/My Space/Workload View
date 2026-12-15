@@ -1,0 +1,26 @@
+Workload View shows, for each person and each day, one bar that compares their estimated work across Projects with their Work Schedule hours. In Phase 1, it is available at tenant level to all users of the tenant.
+
+## How Workload View works
+
+Open **Home** in the left sidebar and select **Workload View** [[CONFIRM: exact navigation label and path; the source says both "Home section" and "My Work", and the existing My Work article describes Home as opening My Work]]. Your name always appears in the first row. Other people's rows appear according to your access [[CONFIRM: which roles can see other people's rows]].
+
+Each bar is the sum of a person's estimated hours for that day across Projects. Their Work Schedule sets the daily benchmark. If Total Hours are at or below the benchmark, the bar is green and sized to the share of the benchmark used. If Total Hours exceed the benchmark, the bar is red, fills the full box, and shows no hours.
+
+Hours display in your duration display unit. If your unit is days, Workload View shows days.
+
+Only Estimation counts toward workload. If a task or subtask has no Estimation, it adds nothing to the totals. It still appears in the task list for that Project.
+
+## What you can do
+
+- **Read a bar.** Hover over a bar to see **Estimated Work: {Allocated Duration}/{Total Duration}**. Clicking a bar does nothing in Phase 1. See [Workload Bar](https://help.5day.io/docs/user-guide/My%20Space/Workload%20View/Workload%20Bar) for colors and sizing.
+- **Filter by Project.** Apply the Project filter to count only the selected Projects toward totals. Without it, totals include every Project where the person has assigned work. [[CONFIRM: whether other filters, such as people, exist]]
+- **Open a Project or "X More" chip.** Select a chip to open its pop-out and see the Project's tasks. [[CONFIRM: what the "X More" chip lists and how pop-outs list tasks and subtasks without Estimation]]
+- **Check how hours are calculated.** Multi-day estimates divide across working days, and multiple assignees follow the Project's Assignee Wise Estimation setting. See [Workload Calculation](https://help.5day.io/docs/user-guide/My%20Space/Workload%20View/Workload%20Calculation).
+- **Create a task.** Select **Add Task** at the top of the view or in a pop-out. Estimation is required. See [Create a task from Workload View](https://help.5day.io/docs/user-guide/My%20Space/Workload%20View/Create%20a%20task%20from%20Workload%20View).
+- **Change the benchmark.** Bars update when a Work Schedule changes. See [Work Schedule in My Settings](https://help.5day.io/docs/user-guide/My%20Settings/Work%20Schedule).
+
+## Who can use Workload View
+
+Every user of the tenant can open Workload View in Phase 1. [[CONFIRM: plan availability]] Totals include hours from Projects you cannot access. You see the correct bar but not that Project's task-level detail. See [Workload View roles and permissions](https://help.5day.io/docs/user-guide/My%20Space/Workload%20View/Workload%20View%20roles%20and%20permissions) for who can see other people's rows.
+
+Workspace-level and Project-level Workload View come in later phases.
