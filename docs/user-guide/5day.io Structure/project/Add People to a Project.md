@@ -61,3 +61,16 @@ An invitation email will be sent. Once the user accepts the invite, they’ll be
 6. Enter the **email address**, assign the **role**, and select **Invite**.
 
 The invited person will receive an email with instructions to join. After confirming their email, they’ll be added directly to the project.
+
+
+### Option 3: Invite directly on project view
+1. From any view inside the project, select **Add Members** in the top-right corner of the project header.
+2. In the field at the top, type a name to find someone already on 5day.io, or an email address to invite someone who isn't.
+3. For an existing workspace member, select the checkbox next to their name. For a new person, select the option to send them an email invite.
+4. Select **Add Members** to confirm.
+ 
+The people you selected are added to the project immediately, and **Already Added** replaces their checkbox the next time you open the panel.
+
+<img width="1618" height="1029" alt="image" src="https://github.com/user-attachments/assets/93a7a006-ed4d-4941-bec3-cebe054f930b" />
+
+ 
