@@ -146,3 +146,13 @@ When at least one filter is active:
 - Feature-based fields (e.g., Tags, Budget Type, Story Points) only appear if those features are enabled in the Project Settings.
 - Filtering applies instantly and updates the task list in real-time.
 
+
+#### Filter with AI
+
+Select **Filter with AI** and describe what you want to see in plain language — for example, *"all high priority tasks"*. 5day.io reads your description and builds the matching filter automatically, setting the right field, operator, and value (for example, **Priority Equals High**), the same way you'd set it up by hand.
+
+The filter it creates behaves like any other: it applies to the view immediately, you can add more conditions with **+ Add**, and you can save it with **Save new filter** or clear it with **Clear Filters**.
+
+<img width="1618" height="1029" alt="image" src="https://github.com/user-attachments/assets/a3a077e4-31f8-493a-ad98-d3576083de40" />
+
+
