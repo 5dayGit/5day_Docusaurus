@@ -36,3 +36,7 @@ You can also choose **Rename** from the document’s three-dot menu when the act
 4. Press **Esc** or select **Close find** to close the bar.
 
 Anyone who can view the document can search it. Replacing text requires edit permission and the active editing slot. Replacements save automatically.
+
+
+<img width="1618" height="1029" alt="image" src="https://github.com/user-attachments/assets/b211ff54-b910-488c-8272-da4a395ffa84" />
+
