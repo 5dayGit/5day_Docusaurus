@@ -12,6 +12,10 @@
 
 The indicator covers the whole document, including its name, icon, body, formatting, and attachments. View-only sessions have no save indicator.
 
+
+<img width="1618" height="1029" alt="image" src="https://github.com/user-attachments/assets/d8afc30a-b1eb-44d3-8176-93050cc30dea" />
+
+
 ## Know when an editing session is recorded
 
 Leaving the document triggers a final save. If the session changed the document, its accumulated edits appear as one document update in **Activity History**. Losing edit access during the session because of a permission or subscription change also triggers a final save and history entry.
