@@ -72,6 +72,16 @@ You can further configure:
 
 These attributes are accessible via the **Project Settings** menu and can be updated at any time.
 
+
+#### Set view for others
+
+Select **Set view for others** from the **···** menu to apply your current view — its filters, sort, and grouping — as the default for everyone with access to this project. Anyone who opens the project afterward sees it the way you set it, until someone changes it again.
+
+Only users with project manager rights can set a view for others. If another manager applies a different view this way, it replaces yours as the new default for the team.
+
+<img width="1618" height="1029" alt="image" src="https://github.com/user-attachments/assets/ebf374a4-0e36-4ac8-80ea-f27d22f951fe" />
+
+
 ## Set up your first project
 
 - [Create a project](https://help.5day.io/docs/user-guide/5day.io%20Structure/project/Create%20Project)
