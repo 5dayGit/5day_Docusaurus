@@ -110,7 +110,8 @@ const sidebars = {
             "user-guide/5day.io Structure/project/Manage Project Features",
             "user-guide/5day.io Structure/project/Manage Project Views",
             "user-guide/5day.io Structure/project/Project Settings",
-            "user-guide/5day.io Structure/project/Import Tasks into a Project"
+            "user-guide/5day.io Structure/project/Import Tasks into a Project",
+            "user-guide/5day.io Structure/project/Minimal Mode",
           ],
         },
         {
@@ -261,6 +262,19 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Gantt View',
+          items: [
+            "user-guide/Views/Gantt View/Introduction",
+            "user-guide/Views/Gantt View/Display Timeline Bars in Gantt View",
+            "user-guide/Views/Gantt View/Create a Dependency Between Tasks",
+            "user-guide/Views/Gantt View/Edit or Remove a Dependency",
+            "user-guide/Views/Gantt View/Add a Dependency While Creating a Task",
+            "user-guide/Views/Gantt View/Gantt View Settings",
+            "user-guide/Views/Gantt View/Save Dependencies in a Project Template",
+          ]
+        },
+        {
+          type: 'category',
           label: 'Timesheet View',
           items: [
             "user-guide/Views/Timesheet View/Intro to Timesheet",
@@ -392,6 +406,19 @@ const sidebars = {
         'user-guide/My Space/My Timesheet',
         'user-guide/My Space/My Reminders',
         'user-guide/My Space/My Calendar',
+        'user-guide/My Space/Workload View',
+        {
+          type: 'category',
+          label: 'Document Management System',
+          items: [
+            'user-guide/My Space/Document Management System/Create or open a document',
+            'user-guide/My Space/Document Management System/Choose an access level',
+            'user-guide/My Space/Document Management System/Comment on documents and manage notifications',
+            'user-guide/My Space/Document Management System/Link documents to work and create tasks',
+            'user-guide/My Space/Document Management System/Check autosave and document activity',
+            'user-guide/My Space/Document Management System/Export or delete a document',
+          ],
+        },
       ],
     },
     {
@@ -463,8 +490,6 @@ const sidebars = {
     //   ],
     // }
   ],
-
-
 };
 
 export default sidebars;
