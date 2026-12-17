@@ -10,6 +10,9 @@ Use comments to discuss a specific passage in a document. Owners, Editors, and C
 
 The selected passage remains highlighted and has a comment marker while the thread exists. Closing an unsubmitted comment discards the draft. Use the comments panel to switch between open and resolved threads. You can reply to any message in an open thread. For longer threads, choose **Show earlier replies** to expand the conversation.
 
+<img width="1618" height="1029" alt="image" src="https://github.com/user-attachments/assets/5b173533-f880-4cf7-9d5d-1b065d217ff2" />
+
+
 ## Manage comments and threads
 
 - **Edit.** If **Edit** is available on a comment you wrote, update the text and save or click outside the field.
