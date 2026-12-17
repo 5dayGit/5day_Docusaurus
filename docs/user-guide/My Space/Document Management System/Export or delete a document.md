@@ -8,6 +8,9 @@ Use **Export** to download a copy of a document. Use **Delete** when you need to
 
 3. Open the downloaded file. Its name matches the document title.
 
+<img width="1618" height="1029" alt="image" src="https://github.com/user-attachments/assets/e1b0bb51-c751-4d5a-9c5b-92a95cdd8046" />
+
+
 If you’re editing the document, 5day.io saves your latest changes before generating the file. When Export is available to you, you can use it while someone else is editing.
 
 The file carries over text formatting, headings, tables, inline images, lists, callouts, and headers and footers. Checklists show their checked or unchecked state. Collapsible sections export fully expanded. Word preserves heading styles and supports updating the table of contents when one is included. Buttons become links, and video or web embeds appear as a thumbnail or link. Review the output before sharing if the original contains internal comments.
