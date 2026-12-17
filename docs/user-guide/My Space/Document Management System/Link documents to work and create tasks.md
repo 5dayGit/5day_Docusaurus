@@ -6,6 +6,9 @@ From an open document, select **Link Document**. Choose a project and, if needed
 
 From a project, section, task, or subtask, open **Files** and choose the option to link an existing document. Select an eligible document you own or one shared with you with Editor access. Documents already linked to that item are excluded from the picker.
 
+<img width="1618" height="1029" alt="image" src="https://github.com/user-attachments/assets/f760a6be-4a84-44da-8d10-94f9f7549e6f" />
+
+
 ## Open or remove a linked document
 
 People with access to the work item’s **Files** can open or download its linked document. Access through the link is view-only. Anyone with direct document access can also use the permissions granted to them through sharing.
