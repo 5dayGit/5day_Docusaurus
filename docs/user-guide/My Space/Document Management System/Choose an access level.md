@@ -8,6 +8,9 @@
 
 - **Owner.** Manage the document you created, including access and document actions.
 
+<img width="1618" height="1029" alt="image" src="https://github.com/user-attachments/assets/bf0bbd14-613b-410b-a0cf-03115399029d" />
+
+
 ## Share, change, or remove access
 
 1. Open **Share Doc** from the document’s three-dot menu, or select the sharing action in the editor.
